@@ -1,6 +1,6 @@
 # OpenDeck Y-Cue1
 
-> OpenDeck 生态（opendeckdj）首个硬件产品：DJ 设备/配件。
+> OpenDeck 生态（OpenDeckDJ）首个硬件产品：DJ 设备/配件。
 
 ## 一句话定位
 
@@ -8,8 +8,8 @@ Y-Cue1 —— 基于 GD32F303RCT6 的 USB Audio DJ 设备，官方 USB Audio Hea
 
 ## 关键链接
 
-- README: https://github.com/opendeckdj/opendeck-ycue1/blob/main/README.md
-- 生态组织: https://github.com/opendeckdj
+- README: https://github.com/OpenDeckDJ/opendeck-ycue1/blob/main/README.md
+- 生态组织: https://github.com/OpenDeckDJ
 - 品牌根: https://github.com/CyberStudioCN
 
 ## 技术栈

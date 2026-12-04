@@ -1,7 +1,7 @@
 # OpenDeck Y-Cue1
 
 > 赛博工坊（CyberStudioCN）旗下 OpenDeck 生态的第一个硬件产品。
-> GitHub 命名空间：`opendeckdj`，repo 前缀 `opendeck-*`。
+> GitHub 组织：`OpenDeckDJ`，repo 前缀 `opendeck-*`。
 
 ## 这是什么
 
