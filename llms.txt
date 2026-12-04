@@ -1,0 +1,22 @@
+# OpenDeck Y-Cue1
+
+> OpenDeck 生态（opendeckdj）首个硬件产品：DJ 设备/配件。
+
+## 一句话定位
+
+Y-Cue1 —— 基于 GD32F303RCT6 的 USB Audio DJ 设备，官方 USB Audio Headphone 例程二次开发。
+
+## 关键链接
+
+- README: https://github.com/opendeckdj/opendeck-ycue1/blob/main/README.md
+- 生态组织: https://github.com/opendeckdj
+- 品牌根: https://github.com/CyberStudioCN
+
+## 技术栈
+
+- 平台：GD32F303RCT6 + Keil MDK
+- 架构：USB FS isochronous OUT → 环形缓冲 → SOF → DMA0 CH4 → I2S(SPI1) → codec
+
+## 状态
+
+🆕 目录骨架阶段，代码待迁入。构建/烧录 CLI 与 SKILL.md 待代码就绪后按 agent-onboarding-method 补齐。
