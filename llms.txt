@@ -8,7 +8,7 @@ Y-Cue1 —— 基于 GD32F303RCT6 的 USB Audio DJ 设备，官方 USB Audio Hea
 
 ## 关键链接
 
-- README: https://github.com/OpenDeckDJ/opendeck-ycue1/blob/main/README.md
+- README: https://github.com/OpenDeckDJ/y-cue1/blob/main/README.md
 - 生态组织: https://github.com/OpenDeckDJ
 - 品牌根: https://github.com/CyberStudioCN
 
